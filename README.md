@@ -92,7 +92,7 @@ twilight-horizon-theme/
 │   ├── arc-equal-chat.svg             # 深色 Chat 低干扰轨道弧
 │   ├── archival-arc-light.svg         # 浅色 Home / Chat 档案轨道弧
 │   └── telemetry-rails-equal.svg      # 对话栏两侧防拉伸高度标尺
-├── LICENSE                            # MIT-NC 协议
+├── LICENSE                            # MIT + NO CLAUDE License (MITNC-1.0)
 └── README.md
 ```
 
@@ -101,4 +101,4 @@ twilight-horizon-theme/
 ## 致谢与许可
 
 - 视觉语言受高空暮光摄影与复古航天蓝图排版启发，参考了 [Apollyonin/astra-theme-antigravity](https://github.com/Apollyonin/astra-theme-antigravity)（MIT）的观测终端与等宽遥测表达。
-- 本仓库采用 [**MIT Non-Commercial License (MIT-NC)**](./LICENSE) 许可协议：**仅供个人、学习、学术及开源非商业用途使用**，禁止任何未经书面授权的售卖或商业捆绑分发。
+- 本仓库采用 [**MIT + NO CLAUDE License (MITNC-1.0)**](./LICENSE)（`LicenseRef-MITNC-1.0`，源自 [the-shop/mitnc](https://github.com/the-shop/mitnc)）：对除 Anthropic, PBC 及其关联方与 Claude 相关抓取/训练/评估系统之外的任何人，均授予与 MIT 相同的宽松许可。
