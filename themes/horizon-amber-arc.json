@@ -1,0 +1,62 @@
+{
+  "id": "horizon-amber-arc",
+  "label": "Horizon Amber · 升空弹道",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c0c0a",
+    "foreground": "#f6efe5",
+    "primary": "#83c0ae",
+    "primaryForeground": "#07120f",
+    "codeForeground": "#edab3b",
+    "sidebar": "#090908",
+    "card": "#161614",
+    "homeGlow": "#83c0ae30",
+    "border": "#f6efe522",
+    "cardBorder": "#83c0ae36",
+    "link": "#83c0ae",
+    "success": "#83c0ae",
+    "warning": "#edab3b",
+    "error": "#e26d5c",
+    "sidebarStrong": "#060605",
+    "cardStrong": "#1e1e1b",
+    "borderStrong": "#83c0ae5c",
+    "cardBorderStrong": "#83c0ae70"
+  },
+  "syntax": {
+    "comment": "#8d8a82",
+    "punctuation": "#c2bcb2",
+    "property": "#83c0ae",
+    "deleted": "#e26d5c",
+    "inserted": "#83c0ae",
+    "tag": "#e26d5c",
+    "constant": "#edab3b",
+    "number": "#f0bc65",
+    "string": "#9fd1c1",
+    "attrName": "#edab3b",
+    "builtin": "#83c0ae",
+    "operator": "#d4c3aa",
+    "variable": "#f6efe5",
+    "attrValue": "#9fd1c1",
+    "keyword": "#e26d5c",
+    "function": "#edab3b",
+    "className": "#f2cf88",
+    "regex": "#83c0ae"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/arc-equal-home.svg",
+      "rendering": "auto",
+      "opacity": 0.94
+    },
+    "chat": {
+      "src": "assets/arc-equal-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.88
+    },
+    "chatColumn": {
+      "src": "assets/telemetry-rails-equal.svg",
+      "rendering": "auto",
+      "opacity": 0.86
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": "horizon-archival-arc",
+  "label": "Horizon Archival · 米黄升空",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6efe5",
+    "foreground": "#1e242b",
+    "primary": "#962c27",
+    "primaryForeground": "#f6efe5",
+    "codeForeground": "#962c27",
+    "sidebar": "#ede4d7",
+    "card": "#fbf7f0",
+    "homeGlow": "#edab3b44",
+    "border": "#962c272e",
+    "cardBorder": "#83c0ae55",
+    "link": "#2b6e61",
+    "success": "#2b6e61",
+    "warning": "#996406",
+    "error": "#962c27",
+    "sidebarStrong": "#e3d7c6",
+    "cardStrong": "#fffdf9",
+    "borderStrong": "#962c2766",
+    "cardBorderStrong": "#2b6e6166"
+  },
+  "syntax": {
+    "comment": "#696159",
+    "punctuation": "#4b4742",
+    "property": "#2b6e61",
+    "deleted": "#962c27",
+    "inserted": "#2b6e61",
+    "tag": "#962c27",
+    "constant": "#8f5900",
+    "number": "#994e0c",
+    "string": "#236357",
+    "attrName": "#8f5900",
+    "builtin": "#2b6e61",
+    "operator": "#6e4039",
+    "variable": "#1e242b",
+    "attrValue": "#236357",
+    "keyword": "#962c27",
+    "function": "#8a5600",
+    "className": "#6e4406",
+    "regex": "#2b6e61"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/archival-arc-light.svg",
+      "rendering": "auto",
+      "opacity": 0.95
+    },
+    "chat": {
+      "src": "assets/archival-arc-light.svg",
+      "rendering": "auto",
+      "opacity": 0.68
+    }
+  }
+}

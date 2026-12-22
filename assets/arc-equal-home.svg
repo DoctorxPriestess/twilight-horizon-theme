@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" shape-rendering="geometricPrecision">
+  <defs>
+    <radialGradient id="caseHaloHome1" gradientUnits="userSpaceOnUse" cx="1537.4" cy="2591.2" r="2440">
+      <stop offset="0%" stop-color="#0c0c0a"/>
+      <stop offset="72%" stop-color="#0c0c0a"/>
+      <stop offset="79%" stop-color="#1b1b19"/>
+      <stop offset="84.5%" stop-color="#292926"/>
+      <stop offset="87.5%" stop-color="#21211f"/>
+      <stop offset="91%" stop-color="#191917"/>
+      <stop offset="96%" stop-color="#10100e"/>
+      <stop offset="100%" stop-color="#0c0c0a"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0c0c0a"/>
+  <rect width="1600" height="1000" fill="url(#caseHaloHome1)"/>
+
+  <!-- Subtle drafting grid -->
+  <g stroke="#f6efe5" stroke-opacity="0.028" stroke-width="1">
+    <line x1="200" y1="0" x2="200" y2="1000"/>
+    <line x1="400" y1="0" x2="400" y2="1000"/>
+    <line x1="600" y1="0" x2="600" y2="1000"/>
+    <line x1="800" y1="0" x2="800" y2="1000"/>
+    <line x1="1000" y1="0" x2="1000" y2="1000"/>
+    <line x1="1200" y1="0" x2="1200" y2="1000"/>
+    <line x1="1400" y1="0" x2="1400" y2="1000"/>
+    <line x1="0" y1="200" x2="1600" y2="200"/>
+    <line x1="0" y1="400" x2="1600" y2="400"/>
+    <line x1="0" y1="600" x2="1600" y2="600"/>
+    <line x1="0" y1="800" x2="1600" y2="800"/>
+  </g>
+
+  <!-- Kármán Line (100 KM boundary) -->
+  <circle cx="1537.4" cy="2591.2" r="2135" fill="none" stroke="#83c0ae" stroke-opacity="0.42" stroke-width="1.1" stroke-dasharray="6 8"/>
+
+  <!-- Earth's Crust: strictly equal-width 1:1:1 (W=20, gap=3), bottom-left 1/6 -> right 5/9 -->
+  <g fill="none">
+    <circle cx="1537.4" cy="2591.2" r="2059" stroke="#83c0ae" stroke-opacity="0.88" stroke-width="20"/>
+    <circle cx="1537.4" cy="2591.2" r="2036" stroke="#edab3b" stroke-opacity="0.92" stroke-width="20"/>
+    <circle cx="1537.4" cy="2591.2" r="2013" stroke="#962c27" stroke-opacity="0.96" stroke-width="20"/>
+  </g>
+
+  <!-- Radial 100 KM altitude drop-line from Kármán breach to crust foot -->
+  <line x1="877.6" y1="560.7" x2="898.0" y2="623.5" stroke="#f6efe5" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="2 3"/>
+
+  <!-- Exact 90° normal liftoff -> Gravity-turn -> G1 Kármán breach -> Concentric LEO wrapping planet -->
+  <path d="M 630.4 731.6 C 601.9 673.2, 787.6 593.1, 877.6 560.7" fill="none" stroke="#f6efe5" stroke-opacity="0.58" stroke-width="1.4"/>
+  <path d="M 877.6 560.7 C 1057.6 495.9, 1243.8 433.6, 1423.8 424.2 A 2170 2170 0 0 1 1640 423.6" fill="none" stroke="#edab3b" stroke-opacity="0.56" stroke-width="1.2" stroke-dasharray="7 6"/>
+
+  <!-- Launch origin on crust -->
+  <circle cx="630.4" cy="731.6" r="6" fill="none" stroke="#e26d5c" stroke-opacity="0.8" stroke-width="1.1"/>
+  <circle cx="630.4" cy="731.6" r="2.8" fill="#e26d5c"/>
+
+  <!-- Kármán breach node -->
+  <circle cx="877.6" cy="560.7" r="7.5" fill="none" stroke="#edab3b" stroke-opacity="0.9" stroke-width="1.2"/>
+  <circle cx="877.6" cy="560.7" r="2.6" fill="#edab3b"/>
+
+  <!-- LEO circularization / SECO node -->
+  <circle cx="1423.8" cy="424.2" r="4.8" fill="none" stroke="#f6efe5" stroke-opacity="0.72" stroke-width="1.1"/>
+  <circle cx="1423.8" cy="424.2" r="1.9" fill="#edab3b"/>
+
+  <text x="877.6" y="536" text-anchor="middle" fill="#f6efe5" fill-opacity="0.48" font-family="monospace" font-size="10" letter-spacing="2">KÁRMÁN LINE // 100 KM</text>
+  <text x="1423.8" y="405" text-anchor="middle" fill="#edab3b" fill-opacity="0.52" font-family="monospace" font-size="9" letter-spacing="1.8">LEO INSERTION</text>
+  <text x="1520" y="948" text-anchor="end" fill="#83c0ae" fill-opacity="0.48" font-family="monospace" font-size="9.5" letter-spacing="2.4">PER ASPERA AD ASTRA</text>
+</svg>

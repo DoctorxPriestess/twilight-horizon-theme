@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" shape-rendering="geometricPrecision">
+  <defs>
+    <radialGradient id="caseHaloChat1" gradientUnits="userSpaceOnUse" cx="1537.4" cy="2591.2" r="2400">
+      <stop offset="0%" stop-color="#0c0c0a"/>
+      <stop offset="75%" stop-color="#0c0c0a"/>
+      <stop offset="82%" stop-color="#181816"/>
+      <stop offset="86.5%" stop-color="#222220"/>
+      <stop offset="91%" stop-color="#161614"/>
+      <stop offset="97%" stop-color="#0e0e0c"/>
+      <stop offset="100%" stop-color="#0c0c0a"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="#0c0c0a"/>
+  <rect width="1600" height="1000" fill="url(#caseHaloChat1)"/>
+
+  <!-- Kármán Line (100 KM boundary) -->
+  <circle cx="1537.4" cy="2591.2" r="2118" fill="none" stroke="#83c0ae" stroke-opacity="0.30" stroke-width="1" stroke-dasharray="5 8"/>
+
+  <!-- Earth's Crust: strictly equal-width 1:1:1 (W=12, gap=3) -->
+  <g fill="none" opacity="0.52">
+    <circle cx="1537.4" cy="2591.2" r="2051" stroke="#83c0ae" stroke-width="12"/>
+    <circle cx="1537.4" cy="2591.2" r="2036" stroke="#edab3b" stroke-width="12"/>
+    <circle cx="1537.4" cy="2591.2" r="2021" stroke="#962c27" stroke-width="12"/>
+  </g>
+
+  <!-- Exact 90° normal liftoff -> Gravity-turn -> G1 Kármán breach -> Concentric LEO wrapping planet -->
+  <path d="M 635.7 742.4 C 607.2 684.0, 792.9 609.3, 882.9 576.9" fill="none" stroke="#f6efe5" stroke-opacity="0.36" stroke-width="1.2"/>
+  <path d="M 882.9 576.9 C 1062.9 512.1, 1244.7 450.6, 1424.7 441.2 A 2153 2153 0 0 1 1640 440.6" fill="none" stroke="#edab3b" stroke-opacity="0.38" stroke-width="1.1" stroke-dasharray="6 6"/>
+
+  <circle cx="635.7" cy="742.4" r="2.2" fill="#e26d5c" fill-opacity="0.82"/>
+  <circle cx="882.9" cy="576.9" r="6" fill="none" stroke="#edab3b" stroke-opacity="0.78" stroke-width="1.1"/>
+  <circle cx="882.9" cy="576.9" r="2.2" fill="#edab3b" fill-opacity="0.92"/>
+  <circle cx="1424.7" cy="441.2" r="4.2" fill="none" stroke="#f6efe5" stroke-opacity="0.52" stroke-width="1"/>
+  <circle cx="1424.7" cy="441.2" r="1.6" fill="#edab3b" fill-opacity="0.85"/>
+  <text x="882.9" y="554" text-anchor="middle" fill="#f6efe5" fill-opacity="0.32" font-family="monospace" font-size="9" letter-spacing="1.8">KÁRMÁN 100 KM</text>
+</svg>
