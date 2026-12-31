@@ -51,12 +51,12 @@
     "chat": {
       "src": "assets/arc-equal-chat.svg",
       "rendering": "auto",
-      "opacity": 0.88
+      "opacity": 0.5
     },
     "chatColumn": {
       "src": "assets/telemetry-rails-equal.svg",
       "rendering": "auto",
-      "opacity": 0.86
+      "opacity": 0.5
     }
   }
 }

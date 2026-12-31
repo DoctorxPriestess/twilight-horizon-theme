@@ -51,7 +51,7 @@
     "chat": {
       "src": "assets/archival-arc-light.svg",
       "rendering": "auto",
-      "opacity": 0.68
+      "opacity": 0.5
     }
   }
 }

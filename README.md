@@ -79,6 +79,20 @@ git clone https://github.com/DoctorxPriestess/twilight-horizon-theme.git ~/.gemi
 
 ---
 
+## 可视化调参台（可选）
+
+仓库内置零依赖的本地调参页，可在浏览器里实时调节 **Chat 底图透明度、标尺浓淡、节点亮度**，或按需启用 **零模糊羽化阅读幕** 并直接写回主题文件（默认只监听 `127.0.0.1`，不常驻后台）：
+
+```bash
+cd ~/.gemini/config/plugins/twilight-horizon-theme
+node tools/tuner.mjs
+# 端口冲突时可指定：node tools/tuner.mjs --port 19836
+```
+
+启动后访问 `http://127.0.0.1:19835`，拖动滑块对照预览区里的 `pwsh` 节点重叠效果，点击 **「应用到本地主题」** 即刻写入；随后在 Antigravity 中切一次预设即可刷新实机画面。将「中心压暗 / 压柔强度」设为 `0%` 时会自动清除多余遮罩节点。
+
+---
+
 ## 目录结构
 
 ```text
@@ -92,6 +106,8 @@ twilight-horizon-theme/
 │   ├── arc-equal-chat.svg             # 深色 Chat 低干扰轨道弧
 │   ├── archival-arc-light.svg         # 浅色 Home / Chat 档案轨道弧
 │   └── telemetry-rails-equal.svg      # 对话栏两侧防拉伸高度标尺
+├── tools/
+│   └── tuner.mjs                      # 零依赖本地可视化调参台
 ├── LICENSE                            # MIT + NO CLAUDE License (MITNC-1.0)
 └── README.md
 ```
